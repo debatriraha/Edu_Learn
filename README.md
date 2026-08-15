@@ -1,70 +1,191 @@
-# Getting Started with Create React App
+# 🎓 EduLearn – Online Education Platform
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+EduLearn is a modern and responsive **Online Education Platform** built with **React.js and Vite**. It provides students with an interactive interface to explore courses, view course details, enroll in courses, and manage their learning dashboard.
 
-## Available Scripts
+## 🚀 Live Demo
 
-In the project directory, you can run:
+🔗 **Live Website:** https://edu-learn-omega.vercel.app/
 
-### `npm start`
+## 📌 About The Project
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+EduLearn is designed to provide a simple and user-friendly online learning experience.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+The website includes multiple educational courses, course details, enrollment functionality, authentication modals, a student dashboard, contact section, dark mode, and responsive design.
 
-### `npm test`
+## ✨ Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+* 🏠 Modern Home Page
+* 📚 Multiple Online Courses
+* 🔍 Course Details View
+* 🎓 Course Enrollment
+* 📊 Student Dashboard
+* 📈 Course Progress Tracking
+* 🔐 Sign In / Register Modal
+* 📩 Contact Form
+* 🗺️ Contact Location / Google Map
+* 🌙 Dark Mode
+* 🔔 Toast Notifications
+* 📱 Fully Responsive Design
+* ⚡ React + Vite
+* 🎨 Clean and Modern UI
 
-### `npm run build`
+## 📚 Available Courses
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+* 🐍 Python Programming
+* 🌐 Web Development
+* ⚛️ React.js Fundamentals
+* 🎨 UI/UX Design
+* 🤖 Artificial Intelligence
+* 🧠 Machine Learning
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛠️ Technologies Used
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Frontend
 
-### `npm run eject`
+* React.js
+* JavaScript
+* HTML5
+* CSS3
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Development Tools
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+* Vite
+* npm
+* Git
+* GitHub
+* VS Code
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Libraries
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+* Lucide React
+* React Icons
+* Other React dependencies
 
-## Learn More
+## 📂 Project Structure
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```text
+EduLearn/
+│
+├── public/
+│   └── images/
+│
+├── src/
+│   ├── components/
+│   │   └── Navbar.jsx
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── style.css
+│
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## ⚙️ Installation & Setup
 
-### Code Splitting
+### 1. Clone the repository
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```bash
+git clone https://github.com/debatriraha/Edu_Learn.git
+```
 
-### Analyzing the Bundle Size
+### 2. Navigate to the project folder
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+cd Edu_Learn
+```
 
-### Making a Progressive Web App
+### 3. Install dependencies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+npm install
+```
 
-### Advanced Configuration
+### 4. Start the development server
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash
+npm run dev
+```
 
-### Deployment
+The application will run on the Vite development server.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 🏗️ Build For Production
 
-### `npm run build` fails to minify
+Create a production build:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+## 📸 Screenshots
+
+Add your EduLearn website screenshots here.
+
+Example:
+
+```text
+screenshots/
+├── home.png
+├── courses.png
+├── course-details.png
+└── dashboard.png
+```
+
+You can display screenshots using:
+
+```markdown
+![EduLearn Home Page](screenshots/home.png)
+
+![Courses Section](screenshots/courses.png)
+
+![Student Dashboard](screenshots/dashboard.png)
+```
+
+## 🎯 Future Improvements
+
+* 🔐 Backend authentication
+* 💾 Database integration
+* 💳 Online payment integration
+* 🎥 Video lectures
+* 📝 Quizzes and assignments
+* 🏆 Course certificates
+* 👨‍💼 Admin dashboard
+* 👤 Student profile management
+* 📚 Real-time course data
+
+## 👩‍💻 Author
+
+**Debatri Raha**
+
+BCA Student | Full-Stack Developer
+
+### Skills
+
+* HTML
+* CSS
+* JavaScript
+* React.js
+* Bootstrap
+* Python
+* C
+* PHP
+* MySQL
+
+## ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub!
+
+---
+
+### ❤️ Made with React.js
+
+**EduLearn – Learn. Grow. Succeed.**
