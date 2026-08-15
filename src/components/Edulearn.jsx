@@ -1,15 +1,15 @@
 import { useState, useRef } from "react";
-import { useInView } from "framer-motion"; // ⚠️ change this if useInView comes from somewhere else
+import { useInView } from "framer-motion"; 
 import ThemeToggle from "./ThemeToggle";
 import StudentDashboard from "./StudentDashboard";
 import CourseCard from "./CourseCard";
 import CourseDetail from "./CourseDetail";
-import { COURSES, STATS } from "../data"; // ⚠️ change this to wherever COURSES/STATS actually live
+import { COURSES, STATS } from "../data"; 
 
 export default function EduLearn() {
-  const [modal, setModal] = useState(null);
+  const [ setModal] = useState(null);
   const [activeNav, setActiveNav] = useState("home");
-  const [toast, setToast] = useState(null);
+  const [ setToast] = useState(null);
   const [darkMode, setDarkMode] = useState(false);
   const [selectedCourse, setSelectedCourse] = useState(null);
 
